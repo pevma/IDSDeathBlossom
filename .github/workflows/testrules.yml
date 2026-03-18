@@ -1,0 +1,3 @@
+- uses: StamusNetworks/suricata-rules-check@v1
+  with:
+    engine-analysis: 'false'
