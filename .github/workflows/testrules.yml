@@ -1,3 +1,15 @@
-- uses: StamusNetworks/suricata-rules-check@v1
-  with:
-    engine-analysis: 'false'
+name: Validate Suricata Rules
+
+on:
+  pull_request:
+  push:
+    branches: 
+      - main
+      - master
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: StamusNetworks/suricata-rules-check@v1
